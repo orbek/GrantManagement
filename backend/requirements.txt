@@ -1,0 +1,8 @@
+azure-functions
+pyodbc
+pytz
+requests
+python-dotenv
+google-genai==1.20.0
+croniter
+bcrypt==4.1.2

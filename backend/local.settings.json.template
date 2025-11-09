@@ -1,0 +1,14 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "APP_URL": "https://mdcgrant.azurewebsites.net",
+    "GMAIL_ADDRESS": "",
+    "GMAIL_PASSWORD": "",
+    "DB_SERVER": "",
+    "DB_NAME": "",
+    "DB_USERNAME": "",
+    "DB_PASSWORD": ""
+  }
+}
